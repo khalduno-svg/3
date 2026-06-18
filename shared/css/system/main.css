@@ -1,0 +1,18 @@
+@import './00-colors-tokens.css';
+@import './01-fonts.css';
+@import './02-base.css';
+@import './03-typography.css';
+@import url('./08-type-roles.css');
+@import './04-layout.css';
+@import './05-components.css';
+@import './06-utilities.css';
+@import './07-brand-overrides.css';
+
+@keyframes pageFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+body {
+  animation: pageFadeIn 0.25s ease;
+}
